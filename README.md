@@ -37,6 +37,9 @@ Welcome to My Calculator!
 5.Unit conversion
 6.Quit
 
+## Project Screenshot
+![Calculator Output](calculator.png)
+
 Enter your choice(1-6):1
 Enter first number: 10
 Enter second number: 20
