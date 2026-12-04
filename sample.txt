@@ -1,0 +1,4 @@
+python is a programming language.
+python is easy to learn.
+learning python helps us build projects.
+programming improves problem solving skills
