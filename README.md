@@ -48,31 +48,63 @@ Result: 30.0
 
 
      ---
+---
 
-## Project 02 – Number Guessing Game & Word Counter
+Project 02 – Number Guessing Game & Word Counter
 
-**Description:**
+Description
 
-A beginner-friendly Python application that combines a Number Guessing Game and a Word Counter.
+This is a beginner-friendly Python project that combines a Number Guessing Game and a Word Counter in one application. It helps users understand random number generation, loops, functions, file handling, and word frequency analysis.
 
-**Features:**
-     - Random number generation (1–100).
-     - 10 attempts to guess the number.
-     - Score calculation system.
-     - Best score tracking.
-     - Reads text from a file.
-     - Counts total and unique words.
-     - Displays the top 10 most frequent words.
+Features
 
-**Technologies Used:**
-     - Python
-     - Random Module
-     - String Module
-     - Collections (Counter)
-     - File Handling
+- Generates a random number between 1 and 100.
+- Provides 10 attempts to guess the number.
+- Displays hints such as Too High and Too Low.
+- Includes an attempt counter and scoring system.
+- Tracks the best score during replay.
+- Reads text from a sample text file.
+- Counts total words and unique words.
+- Displays the top 10 most frequently used words.
+- Handles missing text files.
 
-**Files:**
-   - number_guessing_word_counter.py
-   - sample.txt
-   
-   
+Technologies Used
+
+- Python 3
+- Random Module
+- String Module
+- Collections (Counter)
+- OS Module
+- File Handling
+- VS Code
+
+How to Run
+
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Make sure "sample.txt" is in the same folder as the Python file.
+5. Open the terminal.
+6. Run the following command:
+
+python number_guessing_word_counter.py
+
+7. Select an option from the main menu:
+   - 1 – Number Guessing Game
+   - 2 – Word Counter
+   - 3 – Exit
+
+Sample Output
+
+Number Guessing Game:
+
+- Enter a number between 1 and 100.
+- The program displays Too High or Too Low.
+- When the correct number is guessed, it displays the final score.
+
+Word Counter:
+
+- Displays total words.
+- Displays unique words.
+- Displays the top 10 most common words.
+
