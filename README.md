@@ -44,6 +44,35 @@ Enter your choice(1-6):1
 Enter first number: 10
 Enter second number: 20
 Result: 30.0
-     
+
+
+
+     ---
+
+## Project 02 – Number Guessing Game & Word Counter
+
+**Description:**
+
+A beginner-friendly Python application that combines a Number Guessing Game and a Word Counter.
+
+**Features:**
+     - Random number generation (1–100).
+     - 10 attempts to guess the number.
+     - Score calculation system.
+     - Best score tracking.
+     - Reads text from a file.
+     - Counts total and unique words.
+     - Displays the top 10 most frequent words.
+
+**Technologies Used:**
+     - Python
+     - Random Module
+     - String Module
+     - Collections (Counter)
+     - File Handling
+
+**Files:**
+   - number_guessing_word_counter.py
+   - sample.txt
    
    
