@@ -108,3 +108,51 @@ Word Counter:
 - Displays unique words.
 - Displays the top 10 most common words.
 
+
+Project 3 – Personal Expense Tracker with CSV
+
+Description
+
+The Personal Expense Tracker is a simple Python application used to record and manage daily expenses. It stores expense details in a CSV file and displays total expenses by category.
+
+Features
+
+- Add daily expenses.
+- View all recorded expenses.
+- Filter expenses by category and month.
+- Calculate total expenses for each category.
+- Display the grand total.
+- Find the biggest single expense.
+- Save expense records permanently in a CSV file.
+
+Technologies Used
+
+- Python 3
+- CSV Module
+- Datetime Module
+
+CSV File Details
+
+The program stores expense information in "expenses.csv".
+
+Fields:
+
+- Date
+- Category
+- Description
+- Amount
+
+How to Run
+
+1. Install Python 3.
+2. Open the project folder.
+3. Open the terminal.
+4. Run the following command:
+
+py personal_expense_tracker.py
+
+5. Select an option from the menu.
+
+Learning Outcome
+
+Through this project, I learned how to read and write CSV files, validate user input, filter records, calculate category-wise totals, and manage data using Python.
