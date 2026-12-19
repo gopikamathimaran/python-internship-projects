@@ -156,3 +156,59 @@ py personal_expense_tracker.py
 Learning Outcome
 
 Through this project, I learned how to read and write CSV files, validate user input, filter records, calculate category-wise totals, and manage data using Python.
+
+
+
+
+Project 4 – Web Scraper for Headlines & Quotes
+
+Description
+
+This project is a Python web scraper that collects quotes, authors, and tags from a practice website. It saves the collected data in JSON and text files.
+
+Features
+
+- Fetch data from a public website.
+- Extract quotes, authors, and tags.
+- Collect quotes from multiple pages.
+- Save data in JSON format.
+- Save data in readable text format.
+- Display total quotes collected.
+- Find the most quoted author and most common tag.
+- Handle website connection errors.
+
+Technologies Used
+
+- Python 3
+- Requests
+- BeautifulSoup
+- JSON Module
+
+Data Source
+
+Website: https://quotes.toscrape.com
+
+This website is created for practicing web scraping.
+
+Output Files
+
+- quotes.json
+- quotes.txt
+
+How to Run
+
+1. Install Python 3.
+2. Install required packages:
+
+py -m pip install requests beautifulsoup4
+
+3. Open the project folder in VS Code.
+4. Run the following command:
+
+py scraper.py
+
+Learning Outcome
+
+Through this project, I learned how to send HTTP requests, inspect HTML elements, extract website data using BeautifulSoup, handle multiple pages, and save data in JSON and text formats.
+
+I also learned the importance of polite and legal web scraping.
